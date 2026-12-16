@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đặt lịch phòng tập nhạc</title>
+</head>
+<body>
+  <header>
+    <h1>Phòng tập nhạc</h1>
+  </header>
+
+  <main>
+    <h2>Đặt lịch tập</h2>
+
+    <form action="/dat-lich-tap" method="post">
+
+      <p>
+        <label for="ho-ten">Họ tên người đặt</label>
+        <input type="text" id="ho-ten" name="ho_ten" required>
+      </p>
+
+      <p>
+        <label for="so-dien-thoai">Số điện thoại</label>
+        <input type="tel" id="so-dien-thoai" name="so_dien_thoai" pattern="0[0-9]{9}" required>
+      </p>
+
+      <p>
+        <label for="ngay-tap">Ngày tập</label>
+        <input type="date" id="ngay-tap" name="ngay_tap" required>
+      </p>
+
+      <p>
+        <label for="ca-tap">Ca tập</label>
+        <select id="ca-tap" name="ca_tap">
+          <option value="ca_sang">Ca sáng (8 giờ đến 10 giờ)</option>
+          <option value="ca_chieu">Ca chiều (14 giờ đến 16 giờ)</option>
+          <option value="ca_toi">Ca tối (19 giờ đến 21 giờ)</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="so-nguoi">Số người</label>
+        <input type="number" id="so-nguoi" name="so_nguoi" min="1" max="6" value="1" required>
+      </p>
+
+      <fieldset>
+        <legend>Cần mượn</legend>
+
+        <p>
+          <input type="checkbox" id="dan-phim" name="can_muon" value="dan_phim">
+          <label for="dan-phim">Đàn phím</label>
+        </p>
+
+        <p>
+          <input type="checkbox" id="bo-trong" name="can_muon" value="bo_trong">
+          <label for="bo-trong">Bộ trống</label>
+        </p>
+      </fieldset>
+
+      <p>
+        <button type="submit">Gửi đặt lịch</button>
+        <button type="reset">Nhập lại</button>
+      </p>
+
+    </form>
+  </main>
+
+  <aside>
+    <h2>Nội quy phòng tập</h2>
+    <ul>
+      <li>Giữ gìn vệ sinh phòng tập.</li>
+      <li>Không tự ý di chuyển thiết bị.</li>
+      <li>Sắp xếp thiết bị đúng vị trí sau khi sử dụng.</li>
+    </ul>
+  </aside>
+</body>
+</html>
